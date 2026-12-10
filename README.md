@@ -3,9 +3,9 @@
   <h3>☁️ Cloud & DevOps Engineer | 🤖 AI & MLOps Enthusiast | 🔐 Cybersecurity</h3>
   
   <p>
-    <a href="https://linkedin.com/in/[rohitkumarvishwakarma]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:[YOUR-EMAIL]"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-    <a href="https://twitter.com/[YOUR-TWITTER]"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
+    <a href="https://linkedin.com/in/rohitkumarvishwakarma"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:rohitvishwakarma8082@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+    <a href="https://twitter.com/rohitxx055"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
     <img src="https://komarev.com/ghpvc/?username=Rohit999&label=Profile%20views&color=0e75b6&style=flat" alt="Rohit999" />
   </p>
 </div>
@@ -113,8 +113,9 @@ I am a passionate **Cloud & DevOps Engineer** from India, specializing in buildi
 ### 🤝 Let's Connect!
 
 <div align="center">
-  <a href="https://linkedin.com/in/[YOUR-LINKEDIN]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:[YOUR-EMAIL]"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="[YOUR-PORTFOLIO-WEBSITE]"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/rohitkumarvishwakarma"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rohitvishwakarma8082@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <!-- Uncomment and update the line below if you have a portfolio website -->
+  <!-- <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a> -->
 </div>
 <br/>
