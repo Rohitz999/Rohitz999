@@ -71,14 +71,13 @@ I am a passionate **Cloud & DevOps Engineer** from India, specializing in buildi
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohit999&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Rohit's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Rohit999&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&v=2" alt="Rohit's GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohit999&theme=tokyonight&hide_border=true" alt="Rohit's Streak" width="48%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit999&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="50%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit999&layout=compact&theme=tokyonight&hide_border=true&v=2" alt="Top Languages" width="50%" />
 </div>
-
 ---
 
 ### 🚀 Featured Projects
